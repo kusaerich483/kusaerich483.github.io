@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kebijakan privasi eRTe</title>
+<meta name="description" content="Bagaimana aplikasi eRTe mengakses, memakai, menyimpan, dan membagikan data, termasuk data dari akun Google.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="ikon.png">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<header class="hijau">
+<nav aria-label="Utama">
+<a class="merek" href="index.html"><img src="ikon.png" alt="" width="44" height="44">eRTe</a>
+<a href="index.html">Beranda</a>
+<a href="#kontak">Kontak</a>
+</nav>
+<div class="pita" style="padding-top:24px"><div class="dok">
+<h1>Kebijakan privasi eRTe</h1>
+<p>Berlaku mulai 28 Desember 2026, untuk aplikasi Android eRTe yang dikembangkan oleh ZivarAnyAdelia.</p>
+</div></div>
+</header>
+<main class="pita"><div class="dok">
+<div class="ringkas"><h3 style="margin:0">Ringkasnya</h3>
+<ul>
+<li>Data RT disimpan di HP pemakai. Pengembang tidak punya server untuk data itu dan tidak bisa melihatnya.</li>
+<li>Bila akun Google ditautkan, eRTe hanya menyimpan dan memulihkan cadangannya sendiri di Google Drive akun tersebut.</li>
+<li>Data tidak dijual, tidak dipakai untuk iklan, dan tidak dipakai untuk melatih kecerdasan buatan.</li>
+</ul></div>
+
+<h2>Data yang dicatat di eRTe</h2>
+<p>Semua data berikut diisi oleh pemakai aplikasi, biasanya Ketua RT:</p>
+<ul>
+<li><strong>Data keluarga dan warga:</strong> nomor KK, NIK, nama, alamat, nomor HP, jenis kelamin, tempat dan tanggal lahir, hubungan keluarga, status kawin, agama, pendidikan, pekerjaan dan tempat kerja, bantuan atau beasiswa yang diterima, status rumah, serta kelahiran, kematian, dan perpindahan. Pemakai juga bisa membuat kolom tambahan sendiri.</li>
+<li><strong>Data RT:</strong> identitas RT, nama pengurus, nama pemakai aplikasi, serta gambar tanda tangan dan stempel bila diunggah.</li>
+<li><strong>Surat dan kas:</strong> arsip surat, transaksi kas, dan pembayaran iuran.</li>
+<li><strong>Riwayat:</strong> isi data sebelum diubah, waktu perubahan, dan nama yang mengubahnya.</li>
+</ul>
+<p>Data ini dipakai untuk menjalankan fungsi aplikasi: mendata warga, membuat surat dan laporan, serta mencatat kas.</p>
+<p>Foto KK dibaca di HP untuk mengisi formulir. eRTe tidak mengirim foto itu dan tidak menyimpannya ke data RT. Foto yang Anda pilih dari galeri tetap ada di galeri Anda.</p>
+
+<h2 id="google">Data dari akun Google</h2>
+<p>Menautkan akun Google adalah pilihan. eRTe tetap berjalan tanpa itu.</p>
+<h3>Yang diakses</h3>
+<ul>
+<li><strong>Folder cadangan eRTe di Google Drive</strong>, melalui izin <code>https://www.googleapis.com/auth/drive.appdata</code>. Izin ini hanya membuka folder tersembunyi milik eRTe. Berkas lain di Google Drive Anda tidak bisa dibuka.</li>
+<li><strong>Alamat email akun yang ditautkan</strong>, supaya aplikasi menampilkan dan memakai akun yang benar.</li>
+</ul>
+<p>eRTe tidak menerima kata sandi akun Google Anda.</p>
+<h3>Pemakaiannya</h3>
+<p>eRTe mengirim cadangan setelah data berubah dan HP online, menampilkan daftar cadangan, memulihkan cadangan, dan menghapus cadangan lama. Data Google tidak dipakai untuk hal lain.</p>
+<h3>Penyimpanannya</h3>
+<p>Berkas cadangan berisi seluruh data RT yang disebut di atas. Bersama berkas itu tersimpan keterangan singkat: nama RT, jumlah KK dan warga, model HP, dan kode acak pemasangan aplikasi. Semuanya tersimpan di Google Drive akun Anda dan dikirim melalui sambungan HTTPS. Alamat email akun disimpan di HP saja.</p>
+<h3>Pembagiannya</h3>
+<p>Data dari akun Google tidak dibagikan kepada pengembang atau pihak lain. Google menyimpan cadangan itu sebagai penyedia Google Drive Anda, sesuai <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a>.</p>
+<h3>Penggunaan Terbatas</h3>
+<p>Penggunaan dan transfer informasi yang diterima eRTe dari API Google mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan API Google</a>, termasuk persyaratan Penggunaan Terbatas (Limited Use). Data itu tidak dijual, tidak dipakai untuk iklan, penilaian kredit, atau pelatihan model kecerdasan buatan, dan tidak dibaca oleh pengembang.</p>
+
+<h2>Tempat dan lama penyimpanan</h2>
+<table>
+<thead><tr><th>Tempat</th><th>Berapa lama</th></tr></thead>
+<tbody>
+<tr><td>Di dalam aplikasi</td><td>Sampai data aplikasi dihapus atau aplikasinya dicopot. Setelah data dipulihkan atau dikosongkan, satu salinan data sebelumnya tetap disimpan supaya bisa dikembalikan.</td></tr>
+<tr><td>Folder Download/eRTe di HP</td><td>Cadangan terakhir tiap hari, untuk 7 hari terakhir yang ada cadangannya. Berkas ini tidak ikut terhapus saat aplikasi dicopot.</td></tr>
+<tr><td>Google Drive, bila ditautkan</td><td>3 cadangan terbaru, yang terakhir tiap hari untuk 7 hari, dan yang terakhir tiap bulan untuk 6 bulan. Dari pemasangan eRTe sebelumnya, sampai 3 cadangan terbaru tetap disimpan.</td></tr>
+</tbody></table>
+
+<h2>Keamanan</h2>
+<p>Data di dalam aplikasi disimpan di ruang khusus aplikasi yang dijaga oleh Android. Berkas cadangan di folder Download <strong>tidak dikunci sandi</strong>, jadi siapa pun yang memegang berkasnya bisa membuka isinya. Pakai kunci layar di HP, dan jangan membagikan berkas itu.</p>
+
+<h2>Kapan data keluar dari HP</h2>
+<ul>
+<li><strong>Cadangan Google Drive</strong>, bila Anda menautkan akun.</li>
+<li><strong>Saat Anda membagikannya sendiri</strong>, misalnya mengirim surat, laporan kas, atau berkas unduhan ke orang lain.</li>
+<li><strong>Permintaan lisensi lewat WhatsApp.</strong> Pesannya berisi ID dan nama RT, tanpa data warga, dan baru terkirim setelah Anda menekan kirim. Pengembang memakainya untuk membuat kode lisensi.</li>
+<li><strong>Tombol WhatsApp pada data keluarga.</strong> Nomor yang Anda pilih dibuka di WhatsApp.</li>
+<li><strong>Komponen pembaca foto dari Google (ML Kit).</strong> Komponen ini dapat mengirim data teknis ke Google, seperti model HP, versi aplikasi, kode pemasangan, kinerja, dan kode galat. Isi foto tidak termasuk. Lihat <a href="https://developers.google.com/ml-kit/android-data-disclosure?hl=id">penjelasan Google</a>.</li>
+</ul>
+<p>eRTe tidak memuat iklan dan tidak memakai layanan analitik milik pengembang.</p>
+
+<h2>Menghapus data dan mencabut izin</h2>
+<ul>
+<li><strong>Menghentikan cadangan:</strong> di eRTe, buka Lainnya, Cadangan data, lalu tekan Lepas atau ganti akun. Cadangan yang sudah ada tidak ikut terhapus.</li>
+<li><strong>Menghapus cadangan di Google Drive:</strong> buka Google Drive di komputer, lalu Setelan, Kelola aplikasi. Pada eRTe, tekan Opsi, lalu pilih penghapusan data aplikasi tersembunyi (Delete hidden app data).</li>
+<li><strong>Mencabut izin eRTe:</strong> buka <a href="https://myaccount.google.com/connections">halaman koneksi Akun Google</a>, pilih eRTe, lalu hapus aksesnya. Google dapat ikut menghapus cadangan eRTe di Google Drive, jadi pastikan data di HP masih ada.</li>
+<li><strong>Menghapus data di HP:</strong> copot aplikasi eRTe, lalu hapus folder Download/eRTe.</li>
+</ul>
+
+<h2>Untuk warga yang datanya dicatat</h2>
+<p>Data warga dikumpulkan dan dikelola oleh pengurus RT yang memakai eRTe. Untuk melihat, membetulkan, atau menghapus data Anda atau anak Anda, hubungi Ketua RT. Pengembang tidak menyimpan data itu, jadi tidak bisa mengubahnya.</p>
+
+<h2>Perubahan kebijakan</h2>
+<p>Perubahan ditulis di halaman ini dengan tanggal yang baru. Bila eRTe akan memakai data Google dengan cara baru, pemakai diberi tahu dan diminta persetujuannya lebih dulu.</p>
+
+<h2 id="kontak">Kontak</h2>
+<p>Pertanyaan tentang privasi bisa dikirim ke ZivarAnyAdelia, melalui email <a href="mailto:dev.desadata@gmail.com">dev.desadata@gmail.com</a> atau WhatsApp <a href="https://wa.me/6281313786005">0813-1378-6005</a>.</p>
+
+<section lang="en" id="english">
+<h2>Google user data: English summary</h2>
+<p>Linking a Google account is optional. With the <code>drive.appdata</code> scope, eRTe accesses only its own hidden app folder in the user's Google Drive, plus the email address of the linked account.</p>
+<ul>
+<li><strong>Use:</strong> to create, list, restore, and delete the app's own backups, and to show which account is linked.</li>
+<li><strong>Storage:</strong> backups stay in the user's own Google Drive, and the email address stays on the phone. The developer has no server that receives this data.</li>
+<li><strong>Sharing:</strong> Google user data is not shared with or sold to anyone, and is not used for advertising, credit decisions, or training AI models.</li>
+<li><strong>Deletion:</strong> users can delete backups in Google Drive under Settings, Manage apps, eRTe, Options, Delete hidden app data. They can revoke access from their Google Account.</li>
+</ul>
+<p>eRTe's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+</section>
+</div></main>
+<footer class="hijau"><div class="isi"><p>eRTe, dikembangkan oleh ZivarAnyAdelia. <a href="index.html">Kembali ke beranda</a></p></div></footer>
+</body>
+</html>

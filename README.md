@@ -1,1 +1,3 @@
-# kusaerich483.github.io
+# Situs eRTe
+
+Beranda dan kebijakan privasi aplikasi Android eRTe.
